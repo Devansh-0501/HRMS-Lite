@@ -1,0 +1,75 @@
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Table Header */
+.attendance-table thead {
+  background: #f3f4f6;
+}
+
+.attendance-table th {
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Table Body */
+.attendance-table td {
+  padding: 12px;
+  font-size: 14px;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Zebra rows */
+.attendance-table tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+/* Hover effect */
+.attendance-table tbody tr:hover {
+  background: #eef2ff;
+}
+
+/* Status styles */
+.attendance-table td.present {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.attendance-table td.absent {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.attendance-table td.present::before,
+.attendance-table td.absent::before {
+  content: "●";
+  margin-right: 6px;
+}
+
+/* Empty state */
+.empty {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .attendance-table th,
+  .attendance-table td {
+    padding: 10px;
+    font-size: 13px;
+  }
+}

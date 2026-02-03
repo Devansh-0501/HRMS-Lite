@@ -1,0 +1,45 @@
+.employee-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Inputs take equal width (4 per row on desktop) */
+.employee-form input {
+  flex: 1 1 calc(25% - 12px);
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+/* Button spans full width */
+.employee-form button {
+  width: calc(25% - 12px);
+  padding: 10px;
+  font-size: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.employee-form button:hover {
+  background: #1e40af;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .employee-form input {
+    flex: 1 1 calc(50% - 12px);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .employee-form input {
+    flex: 1 1 100%;
+  }
+}

@@ -1,0 +1,70 @@
+.calendar {
+  margin-top: 16px;
+  border: 1px solid;
+  padding: 5px;
+}
+
+.calendar-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.calendar-day-header {
+  padding: 6px 0;
+}
+
+.calendar-grid {
+  
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+/* 🔥 Base cell with border */
+.calendar-cell {
+  height: 70px;
+  border-radius: 6px;
+  background: #f3f4f6;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 6px;
+  font-size: 14px;
+  position: relative;
+
+  /* NEW */
+  border: 1px solid #d1d5db;
+}
+
+/* 🟢 Present */
+.calendar-cell.present {
+  background: #dcfce7;
+  border-color: #22c55e;
+}
+
+/* 🔴 Absent */
+.calendar-cell.absent {
+  background: #fee2e2;
+  border-color: #ef4444;
+}
+
+/* ⚪ Empty leading cells */
+.calendar-cell.empty {
+  background: transparent;
+  border: 1px solid transparent;
+}
+
+/* 🚫 Disabled / out-of-range */
+.calendar-cell.disabled {
+  background: #e5e7eb;
+  color: #9ca3af;
+  border-color: #e5e7eb;
+  pointer-events: none;
+}
+
+.day {
+  font-weight: 600;
+}

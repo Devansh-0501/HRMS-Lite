@@ -1,0 +1,34 @@
+.attendance-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.attendance-form select,
+.attendance-form input {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+.attendance-form button {
+  padding: 10px 14px;
+  background: #059669;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.attendance-form button:hover {
+  background: #047857;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .attendance-form {
+    grid-template-columns: 1fr;
+  }
+}
